@@ -33,7 +33,7 @@ export default function Experience() {
                   <strong className="font-semibold text-ink-900 dark:text-paper">
                     ASP.NET Core 8 MVC
                   </strong>{' '}
-                  + on-premise GitLab; my starter template is now the team&apos;s standard.
+                  + on-premise GitLab; a starter template I built is now the team&apos;s standard.
                 </li>
                 <li>
                   Built a Project Management System and an Employee Information System for the
