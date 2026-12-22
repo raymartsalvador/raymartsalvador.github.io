@@ -35,8 +35,8 @@ export default function About() {
               <p>
                 I&apos;m a Computer Engineering graduate from the Polytechnic University of the
                 Philippines who&apos;s been shipping software since 2023 — first as a freelance
-                developer for local businesses, now building enterprise systems by day and client
-                projects after hours.
+                developer for local businesses, now building enterprise systems by day and co-leading
+                Cybernest, a small software studio, after hours.
               </p>
               <p>
                 What gets me going isn&apos;t the code itself — it&apos;s watching a paper process
