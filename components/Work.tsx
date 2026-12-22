@@ -9,11 +9,10 @@ export default function Work() {
         <div className="max-w-measure reveal">
           <p className="label text-run dark:text-run-soft">Selected work</p>
           <h2 className="mt-3 font-heading text-3xl sm:text-4xl font-semibold tracking-tight text-ink-900 dark:text-paper">
-            Products I&apos;ve shipped
+            Systems I&apos;ve delivered
           </h2>
           <p className="mt-4 text-lg text-ink-700 dark:text-paper-200/80 leading-relaxed">
-            Live SaaS I built and run, plus enterprise and government systems delivered
-            end-to-end.
+            Enterprise, government and client systems, built end-to-end.
           </p>
         </div>
 
@@ -21,10 +20,12 @@ export default function Work() {
           <FeaturedProjectRow key={project.slug} project={project} index={i} />
         ))}
 
-        <h3 className="mt-24 mb-8 font-heading text-2xl font-semibold tracking-tight text-ink-900 dark:text-paper reveal">
-          More projects
-        </h3>
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-px bg-ink-900/10 dark:bg-paper/10 border border-ink-900/10 dark:border-paper/10">
+        {featuredProjects.length > 0 && (
+          <h3 className="mt-24 mb-8 font-heading text-2xl font-semibold tracking-tight text-ink-900 dark:text-paper reveal">
+            More projects
+          </h3>
+        )}
+        <div className={`${featuredProjects.length > 0 ? '' : 'mt-12 '}grid sm:grid-cols-2 lg:grid-cols-3 gap-px bg-ink-900/10 dark:bg-paper/10 border border-ink-900/10 dark:border-paper/10`}>
           {miniProjects.map((project) => (
             <ProjectCard key={project.slug} project={project} />
           ))}
