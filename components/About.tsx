@@ -28,7 +28,7 @@ export default function About() {
           </div>
           <div className="lg:col-span-8 reveal">
             <p className="label text-run dark:text-run-soft">About</p>
-            <h2 className="mt-3 font-heading text-3xl sm:text-4xl font-semibold tracking-tight text-ink-900 dark:text-paper">
+            <h2 className="mt-3 border-l-2 border-run-400 pl-4 font-heading text-3xl sm:text-4xl font-medium italic tracking-tight text-ink-900 dark:text-paper">
               Builder first, engineer always.
             </h2>
             <div className="mt-6 space-y-4 text-lg text-ink-700 dark:text-paper-200/80 leading-relaxed max-w-measure">
