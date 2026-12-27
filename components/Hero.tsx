@@ -1,3 +1,5 @@
+import Link from 'next/link';
+
 const socials = [
   {
     href: 'https://github.com/raymartsalvador',
@@ -21,12 +23,12 @@ export default function Hero() {
   return (
     <section id="top" className="relative overflow-hidden">
       <div className="mx-auto max-w-6xl px-6 pt-32 pb-16 sm:pt-40 sm:pb-24">
-        <div className="grid lg:grid-cols-12 gap-12 lg:gap-8 items-end">
-          <div className="lg:col-span-8">
+        <div className="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+          <div className="lg:col-span-7">
             <p className="label text-run dark:text-run-soft mb-5 reveal">
               Full-stack .NET engineer · builds with AI tools · Philippines
             </p>
-            <h1 className="font-heading font-semibold tracking-tight text-[2.35rem] sm:text-5xl lg:text-[3.35rem] leading-[1.08] text-ink-900 dark:text-paper reveal">
+            <h1 className="font-heading font-semibold tracking-tight text-[2.35rem] sm:text-5xl lg:text-6xl leading-[1.08] text-ink-900 dark:text-paper reveal">
               I design, build, and ship real products — end to end.
             </h1>
             <p className="mt-7 max-w-measure text-lg sm:text-xl text-ink-700 dark:text-paper-200/85 leading-relaxed reveal">
@@ -71,17 +73,38 @@ export default function Hero() {
             </div>
           </div>
 
-          <dl className="lg:col-span-4 grid grid-cols-2 gap-x-6 gap-y-8 border-t border-ink-900/10 dark:border-paper/15 pt-8 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-8 reveal">
-            {stats.map((s) => (
-              <div key={s.label}>
-                <dt className="label text-ink-700/60 dark:text-paper-200/50">{s.label}</dt>
-                <dd className="mt-2 font-heading text-2xl sm:text-3xl font-semibold tracking-tight text-ink-900 dark:text-paper">
-                  {s.value}
-                </dd>
-              </div>
-            ))}
-          </dl>
+          <figure className="lg:col-span-5 reveal">
+            <div className="frame border border-ink-900/15 dark:border-paper/15">
+              <Link href="/work/bplo/" className="block cursor-pointer">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/assets/images/projects/bplo.webp"
+                  alt="BPLO QueueWise — live queue-calling display board for the City of Biñan"
+                  className="w-full aspect-[16/10] object-cover object-top bg-paper-200 dark:bg-ink-800"
+                />
+              </Link>
+            </div>
+            <figcaption className="mt-3 text-sm text-ink-700/70 dark:text-paper-200/60">
+              QueueWise at the City of Biñan BOSS events.{' '}
+              <Link
+                href="/work/bplo/"
+                className="font-medium text-run dark:text-run-soft hover:underline underline-offset-4"
+              >
+                Read the case study
+              </Link>
+            </figcaption>
+          </figure>
         </div>
+        <dl className="mt-14 grid grid-cols-3 gap-x-6 border-t border-ink-900 dark:border-paper pt-5 reveal">
+          {stats.map((s) => (
+            <div key={s.label}>
+              <dd className="font-heading text-3xl sm:text-4xl font-semibold tracking-tight text-ink-900 dark:text-paper">
+                {s.value}
+              </dd>
+              <dt className="mt-1 text-sm text-ink-700/70 dark:text-paper-200/60">{s.label}</dt>
+            </div>
+          ))}
+        </dl>
       </div>
       <div className="mx-auto max-w-6xl px-6">
         <div className="rule text-ink-900 dark:text-paper" />
