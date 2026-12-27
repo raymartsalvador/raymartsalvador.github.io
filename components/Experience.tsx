@@ -25,27 +25,15 @@ export default function Experience() {
               <p className="mt-1 font-medium text-run dark:text-run-soft">Toshiba Information Equipment Inc.</p>
               <ul className="mt-5 space-y-3 text-ink-700 dark:text-paper-200/80 leading-relaxed text-[15px]">
                 <li>
-                  Sole developer of an on-premise E-Resignation &amp; Clearance System deployed
-                  across an{' '}
-                  <strong className="font-semibold text-ink-900 dark:text-paper">
-                    8,000-employee site
-                  </strong>
-                  , processing{' '}
-                  <strong className="font-semibold text-ink-900 dark:text-paper">
-                    2,500+ resignations
-                  </strong>{' '}
-                  in 2 years and cutting turnaround from weeks to days.
+                  Sole developer of an on-premise E-Resignation &amp; Clearance System for the
+                  whole site, replacing a paper process and shortening its turnaround.
                 </li>
                 <li>
                   Introduced{' '}
                   <strong className="font-semibold text-ink-900 dark:text-paper">
                     ASP.NET Core 8 MVC
                   </strong>{' '}
-                  + on-premise GitLab; my starter template is now the standard for{' '}
-                  <strong className="font-semibold text-ink-900 dark:text-paper">
-                    5+ developers
-                  </strong>
-                  .
+                  + on-premise GitLab; a starter template I built is now the team&apos;s standard.
                 </li>
                 <li>
                   Built a Project Management System and an Employee Information System for the
@@ -66,19 +54,9 @@ export default function Experience() {
               <p className="mt-1 font-medium text-run dark:text-run-soft">Freelance &amp; product work</p>
               <ul className="mt-5 space-y-3 text-ink-700 dark:text-paper-200/80 leading-relaxed text-[15px]">
                 <li>
-                  Delivered{' '}
-                  <strong className="font-semibold text-ink-900 dark:text-paper">
-                    6 production sites
-                  </strong>{' '}
-                  end-to-end for businesses and government — including a queueing system
-                  serving 100–500 citizens daily at the City of Biñan.
-                </li>
-                <li>
-                  Launched and operate{' '}
-                  <strong className="font-semibold text-ink-900 dark:text-paper">
-                    2 live SaaS products
-                  </strong>{' '}
-                  — Certify+ and Peyg — handling design, build, deploy, and support solo.
+                  Delivered production sites end-to-end for businesses, associations and
+                  government — including QueueWise, a queueing system used at the City of
+                  Biñan&apos;s BOSS events.
                 </li>
               </ul>
             </article>

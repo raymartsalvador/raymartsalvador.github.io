@@ -13,9 +13,8 @@ const socials = [
 
 const stats = [
   { value: '3+', label: 'years shipping' },
-  { value: '2,500+', label: 'clearances processed' },
-  { value: '2', label: 'SaaS products live' },
-  { value: '6', label: 'production sites shipped' },
+  { value: '3', label: 'enterprise systems built' },
+  { value: '4', label: 'live client sites' },
 ];
 
 export default function Hero() {
@@ -25,7 +24,7 @@ export default function Hero() {
         <div className="grid lg:grid-cols-12 gap-12 lg:gap-8 items-end">
           <div className="lg:col-span-8">
             <p className="label text-run dark:text-run-soft mb-5 reveal">
-              Full-stack software engineer · .NET + Next.js · Philippines
+              Full-stack .NET engineer · builds with AI tools · Philippines
             </p>
             <h1 className="font-heading font-semibold tracking-tight text-[2.35rem] sm:text-5xl lg:text-[3.35rem] leading-[1.08] text-ink-900 dark:text-paper reveal">
               I design, build, and ship real products — end to end.
@@ -34,11 +33,11 @@ export default function Hero() {
               I&apos;m{' '}
               <span className="text-ink-900 dark:text-paper font-semibold">Raymart Salvador</span>.
               For 3+ years I&apos;ve turned messy processes into production systems — from an
-              enterprise clearance tool across an{' '}
+              enterprise clearance system at a{' '}
               <span className="text-ink-900 dark:text-paper font-semibold">
-                8,000-employee manufacturer
+                large manufacturer
               </span>{' '}
-              to SaaS products I launched and still run myself.
+              to a government queueing system and client websites.
             </p>
             <div className="mt-9 flex flex-wrap items-center gap-3 reveal">
               <a

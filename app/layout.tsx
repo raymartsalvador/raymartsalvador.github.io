@@ -24,7 +24,7 @@ const ibmPlexMono = IBM_Plex_Mono({
 });
 
 const description =
-  'Raymart Salvador — full-stack software engineer (.NET + Next.js). I build and ship production web apps end-to-end, from enterprise systems at an 8,000-employee manufacturer to independent SaaS products like Certify+ and Peyg.';
+  'Raymart Salvador — full-stack .NET engineer who builds with AI tools. I build and ship production web apps end-to-end, from enterprise systems at a large manufacturer to client websites and a government queueing system.';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://raymartsalvador.github.io'),
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     type: 'website',
     title: 'Raymart Salvador — Full-Stack Software Engineer',
     description:
-      'I build and ship production web apps end-to-end — enterprise systems and independent SaaS products.',
+      'I build and ship production web apps end-to-end — enterprise systems and client products.',
     url: 'https://raymartsalvador.github.io',
     images: [
       {
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Raymart Salvador — Full-Stack Software Engineer',
     description:
-      'I build and ship production web apps end-to-end — enterprise systems and independent SaaS products.',
+      'I build and ship production web apps end-to-end — enterprise systems and client products.',
     images: ['/assets/images/og.png'],
   },
 };

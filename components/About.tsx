@@ -1,7 +1,7 @@
 const facts = [
   { label: 'Based in', value: 'Biñan, Laguna, PH' },
   { label: 'Day job', value: 'Enterprise systems' },
-  { label: 'After hours', value: 'SaaS products' },
+  { label: 'After hours', value: 'Client work' },
   { label: 'Community', value: 'Panels & workshops' },
 ];
 
@@ -35,13 +35,13 @@ export default function About() {
               <p>
                 I&apos;m a Computer Engineering graduate from the Polytechnic University of the
                 Philippines who&apos;s been shipping software since 2023 — first as a freelance
-                developer for local businesses, now building enterprise systems by day and my own
-                products after hours.
+                developer for local businesses, now building enterprise systems by day and client
+                projects after hours.
               </p>
               <p>
                 What gets me going isn&apos;t the code itself — it&apos;s watching a paper process
-                turn digital, a local brand get its first online bookings, or a school stop
-                printing certificates by hand. I like owning the whole journey: design, build,
+                turn digital, a local brand get its first online bookings, or a busy permit
+                office run a fair queue. I like owning the whole journey: design, build,
                 deploy, and the unglamorous operating that comes after launch.
               </p>
               <p>
