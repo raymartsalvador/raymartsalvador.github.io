@@ -8,6 +8,12 @@ export default function Footer() {
         <p>© {year} Raymart Salvador</p>
         <div className="flex items-center gap-5">
           <a
+            href="https://raymartsalvador.dev"
+            className="hover:text-run dark:hover:text-run-soft transition-colors duration-200 cursor-pointer"
+          >
+            Coffee and code version
+          </a>
+          <a
             href="/assets/files/RaymartSalvador.pdf"
             className="hover:text-run dark:hover:text-run-soft transition-colors duration-200 cursor-pointer"
           >
